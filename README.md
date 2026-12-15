@@ -10,7 +10,7 @@
 [![Express](https://img.shields.io/badge/Express-4.21.2-000000?logo=express&logoColor=white)](https://expressjs.com/)
 [![Status](https://img.shields.io/badge/status-prototype-orange)](#project-status)
 
-## Table of Contents
+## Table of Contents        
 
 - [Overview](#overview)
 - [Project Status](#project-status)   
